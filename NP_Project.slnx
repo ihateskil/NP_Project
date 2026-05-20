@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="NP_Project_Client/NP_Project_Client.csproj" />
+  <Project Path="NP_Project_Server/NP_Project_Server.csproj" />
+</Solution>
